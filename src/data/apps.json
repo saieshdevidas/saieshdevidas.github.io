@@ -1,20 +1,8 @@
 {
-  "lastUpdated": "2027-01-01T06:17:37.623Z",
+  "lastUpdated": "2027-01-02T05:43:43.613Z",
   "developerId": "Nitro Gaming",
   "developerUrl": "https://play.google.com/store/apps/developer?id=Nitro+Gaming",
   "apps": [
-    {
-      "appId": "com.pctempmonitor.app",
-      "title": "PC Temp Monitor",
-      "summary": "Monitor live Windows PC CPU/GPU temps, VRAM & RAM over local Wi-Fi.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYQ4Q2_iWwoaWN331YQWRZVd1ED9G5KLzYg6ke9wqnWAXOeKVzaDpCOM2BfNtwFXg9kX0NK4rzzo2FZIpWOt8NygC2zqQ",
-      "url": "https://play.google.com/store/apps/details?id=com.pctempmonitor.app",
-      "genre": "Tools",
-      "category": "App",
-      "scoreText": null,
-      "installs": "0+",
-      "status": "Live on Google Play"
-    },
     {
       "appId": "com.aadhyataxi.driver",
       "title": "Aadhya Taxi Driver & Admin",
@@ -25,6 +13,18 @@
       "category": "App",
       "scoreText": null,
       "installs": "5+",
+      "status": "Live on Google Play"
+    },
+    {
+      "appId": "com.pctempmonitor.app",
+      "title": "PC Temp Monitor",
+      "summary": "Monitor live Windows PC CPU/GPU temps, VRAM & RAM over local Wi-Fi.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYQ4Q2_iWwoaWN331YQWRZVd1ED9G5KLzYg6ke9wqnWAXOeKVzaDpCOM2BfNtwFXg9kX0NK4rzzo2FZIpWOt8NygC2zqQ",
+      "url": "https://play.google.com/store/apps/details?id=com.pctempmonitor.app",
+      "genre": "Tools",
+      "category": "App",
+      "scoreText": null,
+      "installs": "1+",
       "status": "Live on Google Play"
     },
     {
